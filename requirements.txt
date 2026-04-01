@@ -1,0 +1,6 @@
+streamlit
+pandas
+plotly
+textblob
+beautifulsoup4
+requests
